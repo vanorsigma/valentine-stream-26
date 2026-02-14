@@ -1,0 +1,4 @@
+server_ip = "localhost"
+server_port = 5123
+mic_sample_rate = 16000
+out_sample_rate = 32000
